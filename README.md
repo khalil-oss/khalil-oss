@@ -1,456 +1,82 @@
-✨
-V2 Available Now!Redesigned UI · More features · Faster performance
-Upgrade to V2 →
-✕
-github profile markdown generator logo
-GitHub Profile README Generator
-Star this repo
-23969
-Fork on GitHub
-8238
-Title
-Hi 👋, I'm
-name
-Subtitle
-A passionate frontend developer from India
-Work
-🔭 I’m currently working on
-project name
-project link
-👯 I’m looking to collaborate on
-project name
-project link
-🤝 I’m looking for help with
-project name
-project link
-🌱 I’m currently learning
-Frameworks, courses etc.
-💬 Ask me about
-react, vue and gsap
-📫 How to reach me
-example@gmail.com
-👨‍💻 All of my projects are available at
-portfolio link
-📝 I regularly write articles on
-blog link
-📄 Know about my experiences
-resume link
-⚡ Fun fact
-I think I am funny
-Skills
-Search Skills
-Programming Languages
+# Hi 👋, I'm Khalil Shaikh
+### A passionate full stack developer from Pakistan
 
-c
+![Coding Animation](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
 
-cplusplus
+---
 
-csharp
+## 📌 About Me
+- 🔭 **Currently working on:** Inventory Management System
+- 🌱 **Currently learning:** Blockchain & Machine Learning
+- 👯 **Looking to collaborate on:** MERN Stack projects
+- 💬 **Ask me about:** MERN Stack, JavaScript, React, Node.js
+- 📫 **How to reach me:** khalilraufs@gmail.com
+- ⚡ **Fun fact:** I love solving coding challenges!
 
-go
+---
 
-java
+## 🔗 Connect with Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/khalil-rauf)
+[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/khalil)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/khalilshykh_786)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khalil-oss)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khalilraufs@gmail.com)
 
-javascript
+---
 
-typescript
+## 💻 Tech Stack
+### Frontend:
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-php
+### Backend:
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
 
-perl
+### Databases:
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white)
 
-ruby
+### Tools:
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-scala
+---
 
-python
+## 📊 GitHub Stats
+<div align="center">
+  
+![Khalil's GitHub stats](https://github-readme-stats.vercel.app/api?username=khalil-oss&show_icons=true&theme=radical&hide_border=true)
 
-swift
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=khalil-oss&layout=compact&theme=radical&hide_border=true)
 
-objectivec
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=khalil-oss&theme=radical&hide_border=true)
 
-clojure
+</div>
 
-rust
+---
 
-haskell
+## 📈 Contribution Graph
+![Khalil's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=khalil-oss&theme=react-dark&hide_border=true)
 
-coffeescript
+---
 
-elixir
+## 🏆 GitHub Trophies
+![trophy](https://github-profile-trophy.vercel.app/?username=khalil-oss&theme=radical&no-frame=true&row=2&column=4)
 
-erlang
+---
 
-nim
-Frontend Development
+<div align="center">
 
-vuejs
+### 📫 How to reach me:
+**Email:** khalilraufs@gmail.com  
+**Portfolio:** Coming Soon!
 
-react
+⭐️ From [khalil-oss](https://github.com/khalil-oss)
 
-svelte
-
-angularjs
-
-angular
-
-backbonejs
-
-bootstrap
-
-vuetify
-
-css3
-
-html5
-
-pug
-
-gulp
-
-sass
-
-redux
-
-webpack
-
-babel
-
-tailwind
-
-materialize
-
-bulma
-
-gtk
-
-qt
-
-wx_widgets
-
-ember
-Backend Development
-
-nodejs
-
-spring
-
-express
-
-graphql
-
-kafka
-
-solr
-
-rabbitMQ
-
-hadoop
-
-nginx
-
-openresty
-
-nestjs
-Mobile App Development
-
-android
-
-flutter
-
-dart
-
-kotlin
-
-nativescript
-
-xamarin
-
-reactnative
-
-ionic
-
-apachecordova
-AI/ML
-
-tensorflow
-
-pytorch
-
-pandas
-
-seaborn
-
-opencv
-
-scikit_learn
-Database
-
-mongodb
-
-mysql
-
-postgresql
-
-redis
-
-oracle
-
-cassandra
-
-couchdb
-
-hive
-
-realm
-
-mariadb
-
-cockroachdb
-
-elasticsearch
-
-sqlite
-
-mssql
-Data Visualization
-
-d3js
-
-chartjs
-
-canvasjs
-
-kibana
-
-grafana
-Devops
-
-aws
-
-docker
-
-jenkins
-
-gcp
-
-kubernetes
-
-bash
-
-azure
-
-vagrant
-
-circleci
-
-travisci
-Backend as a Service(BaaS)
-
-firebase
-
-appwrite
-
-amplify
-
-heroku
-Framework
-
-django
-
-dotnet
-
-electron
-
-symfony
-
-laravel
-
-codeigniter
-
-rails
-
-flask
-
-quasar
-Testing
-
-cypress
-
-selenium
-
-jest
-
-mocha
-
-puppeteer
-
-karma
-
-jasmine
-Software
-
-illustrator
-
-photoshop
-
-xd
-
-figma
-
-blender
-
-sketch
-
-invision
-
-framer
-
-matlab
-
-postman
-Static Site Generators
-
-gatsby
-
-gridsome
-
-hugo
-
-jekyll
-
-nextjs
-
-nuxtjs
-
-11ty
-
-scully
-
-sculpin
-
-sapper
-
-vuepress
-
-hexo
-
-middleman
-Game Engines
-
-unity
-
-unreal
-Automation
-
-zapier
-
-ifttt
-Other
-
-linux
-
-git
-
-arduino
-Social
-github
-github username
-twitter
-twitter username
-dev.to
-dev.to username
-codepen
-codepen username
-codesandbox
-codesandbox username
-stackoverflow
-stackoverflow user ID
-linkedin
-linkedin username
-kaggle
-kaggle username
-facebook
-facebook username
-instagram
-instagram username
-dribbble
-dribbble username
-behance
-behance username
-hashnode
-hashnode username (with @)
-medium
-medium username (with @)
-youtube
-youtube channel name
-codechef
-codechef username
-hackerrank
-hackerrank username
-codeforces
-codeforces username
-leetcode
-leetcode username
-topcoder
-topcoder username
-hackerearth
-hackerearth user (with @)
-geeksforgeeks
-GFG (<username>/profile)
-discord
-discord invite (only code)
-rssfeed
-RSS feed URL
-Add-ons
-
-display visitors count badge
-
-
-display github trophy
-
-display github profile stats card
-
-
-display top skills
-
-
-display github streak stats
-
-
-display twitter badge
-
-display latest dev.to blogs dynamically (GitHub Action)
-
-display latest medium blogs dynamically (GitHub Action)
-
-display latest blogs from your personal blog dynamically (GitHub Action)
-Support
-buymeacoffee
-buymeacoffee username
-buymeakofi
-Ko-fi username
-Generate README
-Config optionsnew feature
-Reset form
-Paste JSON code or upload file
-No file chosenUpload json file
-Restore
-Tips
-* Enter the downloaded JSON text to restore.
-* Press reset to reset the form.
-github profile markdown generator logo
-GitHub Profile README Generator
-Pages
-Addons
-Support
-About
-More
-Github
-Releases
-Issues
-Pull Requests
-Join Community
-Discord of the community
-Developed in India 🇮🇳
-Buy Me A Coffee
+</div>
